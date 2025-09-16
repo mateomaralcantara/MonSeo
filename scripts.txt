@@ -1,0 +1,8 @@
+¿Qué sigue ahora?
+Dime cuál de estas 3 cosas quieres hacer primero:
+
+🔍 Script para buscar y listar grupos por territorio
+
+🤝 Script para unirse automáticamente a los grupos
+
+🧑‍🤝‍🧑 Scraper de miembros y mensajeador personalizado

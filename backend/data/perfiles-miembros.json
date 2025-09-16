@@ -1,0 +1,62 @@
+[
+  {
+    "nombre": "Facebook",
+    "perfil": "https://web.facebook.com/"
+  },
+  {
+    "nombre": "Únete a Facebook o inicia sesión",
+    "perfil": "https://web.facebook.com/"
+  },
+  {
+    "nombre": "¿Olvidaste tu cuenta?",
+    "perfil": "https://web.facebook.com/recover/initiate?lwv=110&ars=royal_blue_bar"
+  },
+  {
+    "nombre": "Registrarte",
+    "perfil": "https://web.facebook.com/r.php?locale=es_LA"
+  },
+  {
+    "nombre": "Registrarte",
+    "perfil": "https://web.facebook.com/reg/"
+  },
+  {
+    "nombre": "Iniciar sesión",
+    "perfil": "https://web.facebook.com/login/"
+  },
+  {
+    "nombre": "Facebook Lite",
+    "perfil": "https://web.facebook.com/lite/"
+  },
+  {
+    "nombre": "Centro de información de votación",
+    "perfil": "https://web.facebook.com/votinginformationcenter/?entry_point=c2l0ZQ%3D%3D"
+  },
+  {
+    "nombre": "Política de privacidad",
+    "perfil": "https://web.facebook.com/privacy/policy/?entry_point=facebook_page_footer"
+  },
+  {
+    "nombre": "Centro de privacidad",
+    "perfil": "https://web.facebook.com/privacy/center/?entry_point=facebook_page_footer"
+  },
+  {
+    "nombre": "Cookies",
+    "perfil": "https://web.facebook.com/policies/cookies/"
+  },
+  {
+    "nombre": "Opciones de anuncios",
+    "perfil": "https://web.facebook.com/help/568137493302217"
+  },
+  {
+    "nombre": "Importación de contactos y no usuarios",
+    "perfil": "https://web.facebook.com/help/637205020878504"
+  },
+  {
+    "nombre": "Configuración",
+    "perfil": "https://web.facebook.com/settings"
+  },
+  {
+    "nombre": "Registro de actividad",
+    "perfil": "https://web.facebook.com/allactivity?privacy_source=activity_log_top_menu"
+  }
+]

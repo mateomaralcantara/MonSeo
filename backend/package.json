@@ -1,0 +1,37 @@
+{
+  "$schema": "https://json.schemastore.org/package.json",
+  "name": "monseo-backend",
+  "version": "1.0.0",
+  "description": "Backend del sistema MonSeo",
+  "type": "module",
+  "main": "gateway/src/main.ts",
+  "scripts": {
+    "start": "ts-node gateway/src/main.ts",
+    "dev": "ts-node-dev --respawn --transpile-only gateway/src/main.ts",
+    "start:dev": "ts-node-dev --respawn --transpile-only src/main.ts",
+    "scrape:login": "node save-cookies.js",
+    "scrape:groups": "node scrape-groups.js",
+    "scrape:posts": "node scrape-posts.js"
+  },
+  "dependencies": {
+    "@langchain/openai": "^0.5.10",
+    "@nestjs/axios": "^4.0.0",
+    "@nestjs/common": "^11.1.2",
+    "@nestjs/core": "^11.1.2",
+    "@nestjs/schedule": "^6.0.0",
+    "axios": "^1.12.2",
+    "langchain": "^0.3.25",
+    "openai": "^4.98.0",
+    "puppeteer": "^24.10.1",
+    "reflect-metadata": "^0.2.2",
+    "rxjs": "^7.8.2"
+  },
+  "devDependencies": {
+    "@types/node": "^22.18.4",
+    "esbuild": "^0.25.5",
+    "ts-node": "^10.9.2",
+    "ts-node-dev": "^2.0.0",
+    "tsx": "^4.20.1",
+    "typescript": "^5.8.3"
+  }
+}

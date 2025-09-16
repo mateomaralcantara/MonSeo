@@ -1,0 +1,122 @@
+
+
+monseo-frontend/
+├── public/
+├── src/
+│   ├── app/
+│   ├── components/
+│   ├── styles/
+│   ├── utils/
+│   ├── context/
+│   ├── services/
+│   └── config.ts
+├── tailwind.config.ts
+├── tsconfig.json
+├── package.json
+├── .eslintrc.json
+└── .env.local
+
+
+src/
+└── app/
+    ├── page.tsx               → Página principal (home)
+    ├── dashboard/
+    │   └── page.tsx           → /dashboard
+    ├── seo/
+    │   └── page.tsx           → /seo
+    ├── social/
+    │   └── page.tsx           → /social
+    ├── email/
+    │   └── page.tsx           → /email
+    ├── ads/
+    │   └── page.tsx           → /ads
+    ├── funnels/
+    │   └── page.tsx           → /funnels
+    ├── automations/
+    │   └── page.tsx           → /automations
+    └── reports/
+        └── page.tsx           → /reports
+
+
+monseo/
+├── frontend/                 # Next.js 15 + Tailwind + Zustand + Charts + WebSocket
+│   ├── src/
+│   │   ├── app/             # Todas las páginas (SEO, Ads, Social, Email, etc.)
+│   │   ├── components/      # Componentes modulares reutilizables
+│   │   ├── hooks/           # Custom hooks (useMonseoIA, useFunnels)
+│   │   ├── services/        # Llamadas a backend
+│   │   ├── stores/          # Zustand global state
+│   │   ├── styles/
+│   │   └── monseo-config.ts # Config global y estructura de módulos
+│   ├── public/
+│   └── tailwind.config.js
+
+├── backend/                 # NestJS + FastAPI (microservicios conectados)
+│   ├── monseo-api/          # Gateway principal con rutas globales y auth
+│   ├── modules/
+│   │   ├── seo-engine/
+│   │   ├── ads-engine/
+│   │   ├── social-engine/
+│   │   ├── email-engine/
+│   │   ├── funnels-engine/
+│   │   ├── reports-engine/
+│   │   ├── automation-engine/
+│   │   └── ai-intelligence/ # Módulo IA maestro
+│   └── prisma/              # Base de datos relacional + esquema
+│
+├── database/
+│   ├── postgresql/          # Datos estructurados (usuarios, leads, funnels)
+│   ├── mongodb/             # Datos dinámicos (métricas, logs)
+│   └── redis/               # Cache, colas y estados
+
+├── agents/                  # Agentes de IA
+│   ├── campaign-analyzer.ts
+│   ├── funnel-optimizer.ts
+│   ├── copywriter-ai.ts
+│   └── action-suggester.ts
+
+├── automation/              # Lógica avanzada de eventos tipo Zapier
+│   ├── triggers/
+│   ├── actions/
+│   └── workflows/
+
+├── integrations/            # APIs externas conectadas
+│   ├── meta/
+│   ├── tiktok/
+│   ├── youtube/
+│   ├── mailchimp/
+│   └── semrush/
+
+├── reports/                 # Exportadores: CSV, PDF, Webhook
+│   ├── generators/
+│   ├── templates/
+│   └── scheduler/
+
+├── websocket/               # Comunicación en tiempo real
+│   ├── notifications/
+│   └── ai-insights/
+
+└── docs/                    # Documentación interna del sistema
+
+
+https://chatgpt.com/c/6817d6b2-cd34-800b-b67c-1d42dcd44bc5
+
+
+
+
+MonSeo y MonSocial
+
+1. Scraping email y ip
+2. Autopulicacion en facebook
+3. Automatización de crecimientos para pruebas, bots likes, suscriptores
+4. Chat 
+
+
+https://chatgpt.com/c/684a5a75-dd60-800b-819f-45ee2dad58ef
+https://chatgpt.com/c/6824c678-8258-800b-a0d0-a6461edbf8b8
+
+backend   npm run start:dev
+
+frontend  npm run dev
+
+https://chatgpt.com/c/6817d6b2-cd34-800b-b67c-1d42dcd44bc5

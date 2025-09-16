@@ -1,0 +1,5 @@
+Gracias por proporcionar la información de las versiones. Es muy útil.
+
+Node.js: v20.19.0
+npm: 10.8.2
+TypeScript (usado por npx tsc): Version 4.9.5
