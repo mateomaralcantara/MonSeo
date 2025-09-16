@@ -1,0 +1,19 @@
+@"
+# Node / Next
+node_modules/
+**/node_modules/
+.next/
+out/
+dist/
+build/
+.vercel/
+# Python
+venv*/
+venv310/
+# Env
+.env
+.env.*
+# Misc
+coverage/
+.turbo/
+"@ | Set-Content .gitignore
